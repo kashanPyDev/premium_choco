@@ -23,13 +23,13 @@ export default function Story() {
 
                 <div className="mt-16 grid grid-cols-1 md:grid-cols-3 gap-8">
                     <div className="aspect-[3/4] rounded-2xl overflow-hidden bg-white/5">
-                        <img src="https://images.unsplash.com/photo-1614357288647-a8b29f0ce63a?q=80&w=2670&auto=format&fit=crop" className="w-full h-full object-cover opacity-60 hover:opacity-100 transition-opacity duration-700" alt="Harvest" />
+                        <img src="https://images.unsplash.com/photo-1579372786545-d24232daf584?q=80&w=2670&auto=format&fit=crop" className="w-full h-full object-cover opacity-60 hover:opacity-100 transition-opacity duration-700" alt="Harvest" />
                     </div>
                     <div className="aspect-[3/4] rounded-2xl overflow-hidden bg-white/5 md:mt-12">
                         <img src="https://images.unsplash.com/photo-1549007994-cb92caebd54b?q=80&w=2670&auto=format&fit=crop" className="w-full h-full object-cover opacity-60 hover:opacity-100 transition-opacity duration-700" alt="Process" />
                     </div>
                     <div className="aspect-[3/4] rounded-2xl overflow-hidden bg-white/5">
-                        <img src="https://images.unsplash.com/photo-1616031026526-7c858c89b78a?q=80&w=2574&auto=format&fit=crop" className="w-full h-full object-cover opacity-60 hover:opacity-100 transition-opacity duration-700" alt="Artisan" />
+                        <img src="https://images.unsplash.com/photo-1582121332768-15a0c8dd897d?q=80&w=2670&auto=format&fit=crop" className="w-full h-full object-cover opacity-60 hover:opacity-100 transition-opacity duration-700" alt="Artisan" />
                     </div>
                 </div>
             </div>

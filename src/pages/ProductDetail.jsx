@@ -146,11 +146,11 @@ export default function ProductDetail() {
                 <h3 className="text-2xl font-bold mb-12">The Golden Craft</h3>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
                     <div className="aspect-video rounded-2xl overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1623855244183-52fd8d3ce2f7?q=80&w=2574&auto=format&fit=crop" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" alt="Process 1" />
+                        <img src="https://images.unsplash.com/photo-1548810967-0c6f1a4e50d6?q=80&w=2574&auto=format&fit=crop" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" alt="Process 1" />
                     </div>
                     <div className="flex flex-col justify-center">
                         <div className="aspect-video rounded-2xl overflow-hidden mb-8">
-                            <img src="https://images.unsplash.com/photo-1605634690858-a5796c808819?q=80&w=2670&auto=format&fit=crop" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" alt="Process 2" />
+                            <img src="https://images.unsplash.com/photo-1511381939415-e44015466834?q=80&w=2670&auto=format&fit=crop" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" alt="Process 2" />
                         </div>
                         <p className="text-white/60 leading-relaxed text-sm">
                             Inspired by the gold leafing techniques of Renaissance artisans, our Master Chocolatiers hand-apply 24-karat edible gold to each truffle. The Chuao cocoa beans are sourced from a single estate in Venezuela, where they are fermented for precisely 120 hours to develop their signature profile.
